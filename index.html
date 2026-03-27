@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simon Says Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow glow1"></div>
+  <div class="background-glow glow2"></div>
+
+  <div class="container">
+    <header class="top-section">
+      <h1>🎮 Simon Says</h1>
+      <p class="subtitle">Test your memory and concentration</p>
+    </header>
+
+    <div class="game-wrapper">
+      <div class="left-panel card">
+        <h2 id="status">Press Start or Any Key to Begin</h2>
+
+        <div class="score-board">
+          <div class="score-box">
+            <span class="label">Level</span>
+            <span id="levelDisplay" class="value">0</span>
+          </div>
+
+          <div class="score-box">
+            <span class="label">High Score</span>
+            <span id="highScore" class="value">0</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn">Start Game</button>
+          <button id="restartBtn">Restart</button>
+        </div>
+
+        <div class="instructions">
+          <h3>How to Play</h3>
+          <ul>
+            <li>Watch the color sequence carefully.</li>
+            <li>Click the colors in the same order.</li>
+            <li>Each level adds one more color.</li>
+            <li>If you click the wrong color, the game ends.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="right-panel card">
+        <div class="btn-container">
+          <div class="line-1">
+            <div class="btn red" id="red">
+              <span>RED</span>
+            </div>
+            <div class="btn green" id="green">
+              <span>GREEN</span>
+            </div>
+          </div>
+
+          <div class="line-2">
+            <div class="btn yellow" id="yellow">
+              <span>YELLOW</span>
+            </div>
+            <div class="btn purple" id="purple">
+              <span>PURPLE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Created by Navya Sri Sripadam • Simon Says Game</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
